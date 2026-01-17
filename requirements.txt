@@ -1,0 +1,23 @@
+# Core ML Frameworks
+torch>=2.4.0
+xformers>=0.0.27
+
+# Fine-tuning & Optimization
+unsloth>=2024.8
+unsloth_zoo
+peft
+bitsandbytes
+trl<0.9.0
+accelerate
+
+# Data & Metrics
+datasets==4.3.0
+evaluate
+rouge_score
+
+# Deployment & UI
+gradio>=5.0.0
+huggingface_hub>=1.0.0
+llama-cpp-python
+pandas
+matplotlib
